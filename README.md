@@ -12,7 +12,7 @@ Aplicação desktop em **Java Swing** para planejar as despesas de um passeio em
 |---|---|
 | Matheus Castro Meireles | 2641580 |
 | Felipe Silva Gonzaga | 2642533 |
-| Cibely Dias Felix | 26416657 |
+| Cibely Dias Felix | 2641647 |
 | José Airton Jorge Ferreira da Silva | 2640874 |
 | Daniel Germano de Sousa Peixoto | 2640909 |
 
