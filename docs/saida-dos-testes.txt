@@ -1,0 +1,141 @@
+
+== Caso de referência (seção 4) ==
+[ OK  ] Ana - Transporte | esperado: R$ 30,00 | obtido: R$ 30,00
+[ OK  ] Bruno - Transporte | esperado: R$ 30,00 | obtido: R$ 30,00
+[ OK  ] Carla - Transporte | esperado: R$ 30,00 | obtido: R$ 30,00
+[ OK  ] Ana - Almoço | esperado: R$ 20,00 | obtido: R$ 20,00
+[ OK  ] Bruno - Almoço | esperado: R$ 20,00 | obtido: R$ 20,00
+[ OK  ] Carla - Almoço | esperado: R$ 20,00 | obtido: R$ 20,00
+[ OK  ] Ana - Atividade recreativa | esperado: R$ 15,00 | obtido: R$ 15,00
+[ OK  ] Bruno - Atividade recreativa | esperado: R$ 0,00 | obtido: R$ 0,00
+[ OK  ] Carla - Atividade recreativa | esperado: R$ 15,00 | obtido: R$ 15,00
+[ OK  ] Ana - Sobremesa | esperado: R$ 10,00 | obtido: R$ 10,00
+[ OK  ] Bruno - Sobremesa | esperado: R$ 10,00 | obtido: R$ 10,00
+[ OK  ] Carla - Sobremesa | esperado: R$ 10,00 | obtido: R$ 10,00
+[ OK  ] Total Ana | esperado: R$ 75,00 | obtido: R$ 75,00
+[ OK  ] Total Bruno | esperado: R$ 60,00 | obtido: R$ 60,00
+[ OK  ] Total Carla | esperado: R$ 75,00 | obtido: R$ 75,00
+[ OK  ] Custo total | esperado: R$ 210,00 | obtido: R$ 210,00
+[ OK  ] Situação Ana | esperado: Excede em R$ 5,00 | obtido: Excede em R$ 5,00
+[ OK  ] Situação Bruno (igual ao limite) | esperado: Dentro do orçamento | obtido: Dentro do orçamento
+[ OK  ] Situação Carla | esperado: Excede em R$ 5,00 | obtido: Excede em R$ 5,00
+
+== Centavos no rateio ==
+[ OK  ] Código 1 | esperado: R$ 33,34 | obtido: R$ 33,34
+[ OK  ] Código 2 | esperado: R$ 33,33 | obtido: R$ 33,33
+[ OK  ] Código 3 | esperado: R$ 33,33 | obtido: R$ 33,33
+[ OK  ] Soma | esperado: R$ 100,00 | obtido: R$ 100,00
+
+== Entradas e vínculos inválidos ==
+   mensagem: Selecione pelo menos um participante para a despesa.
+[ OK  ] Despesa sem participantes é recusada | esperado: true | obtido: true
+   mensagem: O valor da despesa deve ser maior que zero.
+[ OK  ] Valor negativo é recusado | esperado: true | obtido: true
+   mensagem: O valor da despesa deve ser maior que zero.
+[ OK  ] Valor zero é recusado | esperado: true | obtido: true
+   mensagem: A descrição da despesa é obrigatória.
+[ OK  ] Descrição vazia é recusada | esperado: true | obtido: true
+   mensagem: O campo valor é obrigatório.
+[ OK  ] Valor vazio é recusado | esperado: true | obtido: true
+   mensagem: Valor inválido no campo valor: abc
+[ OK  ] Valor com letras é recusado | esperado: true | obtido: true
+   mensagem: O participante Ana foi selecionado mais de uma vez.
+[ OK  ] Participante repetido é recusado | esperado: true | obtido: true
+   mensagem: Já existe um participante com o código 1.
+[ OK  ] Código duplicado é recusado | esperado: true | obtido: true
+   mensagem: O orçamento não pode ser negativo.
+[ OK  ] Orçamento negativo é recusado | esperado: true | obtido: true
+   mensagem: O nome do participante é obrigatório.
+[ OK  ] Nome vazio é recusado | esperado: true | obtido: true
+   mensagem: O nome do participante é obrigatório.
+[ OK  ] Alteração com nome vazio é recusada | esperado: true | obtido: true
+[ OK  ] Continua com 4 despesas | esperado: 4 | obtido: 4
+[ OK  ] Continua com 3 participantes | esperado: 3 | obtido: 3
+[ OK  ] Nome da Ana não mudou | esperado: Ana | obtido: Ana
+[ OK  ] Orçamento da Ana não mudou | esperado: R$ 70,00 | obtido: R$ 70,00
+[ OK  ] Custo total não mudou | esperado: R$ 210,00 | obtido: R$ 210,00
+
+== Alteração de orçamento ==
+[ OK  ] Total da Ana continua | esperado: R$ 75,00 | obtido: R$ 75,00
+[ OK  ] Ana agora dentro do orçamento | esperado: Dentro do orçamento | obtido: Dentro do orçamento
+
+== Exclusão de despesa ==
+[ OK  ] Total Ana | esperado: R$ 60,00 | obtido: R$ 60,00
+[ OK  ] Total Bruno | esperado: R$ 60,00 | obtido: R$ 60,00
+[ OK  ] Total Carla | esperado: R$ 60,00 | obtido: R$ 60,00
+[ OK  ] Custo total | esperado: R$ 180,00 | obtido: R$ 180,00
+
+== Edição de despesa (recalcula) ==
+[ OK  ] Tipo mudou | esperado: Por pessoa | obtido: Por pessoa
+[ OK  ] Total Ana | esperado: R$ 70,00 | obtido: R$ 70,00
+[ OK  ] Total Bruno | esperado: R$ 55,00 | obtido: R$ 55,00
+[ OK  ] Custo total | esperado: R$ 195,00 | obtido: R$ 195,00
+
+== Exclusão de participante ==
+   mensagem: Não é possível excluir Bruno, pois este participante está na despesa "Transporte". Exclua a despesa ou desmarque o participante nela antes.
+[ OK  ] Não exclui participante com despesa | esperado: true | obtido: true
+[ OK  ] Bruno continua cadastrado | esperado: 3 | obtido: 3
+[ OK  ] Exclui participante sem despesa | esperado: 3 | obtido: 3
+
+== Salvar e reiniciar ==
+[ OK  ] Nome | esperado: Passeio da turma | obtido: Passeio da turma
+[ OK  ] Participantes (sem duplicar) | esperado: 3 | obtido: 3
+[ OK  ] Despesas (sem duplicar) | esperado: 4 | obtido: 4
+[ OK  ] Total Ana | esperado: R$ 75,00 | obtido: R$ 75,00
+[ OK  ] Total Bruno | esperado: R$ 60,00 | obtido: R$ 60,00
+[ OK  ] Total Carla | esperado: R$ 75,00 | obtido: R$ 75,00
+[ OK  ] Custo total | esperado: R$ 210,00 | obtido: R$ 210,00
+[ OK  ] Vínculo despesa-participante preservado | esperado: true | obtido: true
+[ OK  ] Carregar de novo não duplica | esperado: 4 | obtido: 4
+
+== Problema no arquivo ==
+   mensagem: Arquivo não encontrado.
+[ OK  ] Arquivo ausente gera erro | esperado: true | obtido: true
+[ OK  ] Planejamento mantido após arquivo ausente | esperado: true | obtido: true
+   mensagem: Arquivo inválido ou de uma versão incompatível do programa.
+[ OK  ] Arquivo inválido gera erro | esperado: true | obtido: true
+[ OK  ] Planejamento mantido após arquivo inválido | esperado: true | obtido: true
+[ OK  ] Planejamento vazio pode ser iniciado | esperado: 0 | obtido: 0
+
+== Simulador de alternativas (extra) ==
+[ OK  ] Tem solução | esperado: true | obtido: true
+[ OK  ] Retirou a sobremesa | esperado: Sobremesa | obtido: Sobremesa
+[ OK  ] Só uma retirada | esperado: 1 | obtido: 1
+[ OK  ] Ana | esperado: R$ 65,00 | obtido: R$ 65,00
+[ OK  ] Bruno | esperado: R$ 50,00 | obtido: R$ 50,00
+[ OK  ] Carla | esperado: R$ 65,00 | obtido: R$ 65,00
+[ OK  ] Total | esperado: R$ 180,00 | obtido: R$ 180,00
+[ OK  ] Original não foi alterado | esperado: R$ 210,00 | obtido: R$ 210,00
+[ OK  ] Ana com R$ 40,00: sem solução | esperado: false | obtido: false
+[ OK  ] Essenciais da Ana custam R$ 50,00 | esperado: R$ 50,00 | obtido: R$ 50,00
+   mensagem: [Ana: as despesas essenciais custam R$ 50,00 e o orçamento é R$ 40,00 (excesso de R$ 10,00)]
+
+== Cenário da equipe: jantar no Esttaleiro ==
+[ OK  ] Uber carro 1 - Matheus (cód. 1 recebe centavo) | esperado: R$ 9,27 | obtido: R$ 9,27
+[ OK  ] Uber carro 1 - Felipe (cód. 2 recebe centavo) | esperado: R$ 9,27 | obtido: R$ 9,27
+[ OK  ] Uber carro 1 - Cibely | esperado: R$ 9,26 | obtido: R$ 9,26
+[ OK  ] Uber carro 1 - Daniel não participa | esperado: R$ 0,00 | obtido: R$ 0,00
+[ OK  ] Tacos - Matheus (cód. 1 recebe centavo) | esperado: R$ 19,34 | obtido: R$ 19,34
+[ OK  ] Tacos - Daniel | esperado: R$ 19,33 | obtido: R$ 19,33
+[ OK  ] Total Matheus | esperado: R$ 168,59 | obtido: R$ 168,59
+[ OK  ] Total Felipe | esperado: R$ 210,58 | obtido: R$ 210,58
+[ OK  ] Total Cibely | esperado: R$ 191,24 | obtido: R$ 191,24
+[ OK  ] Total José Airton | esperado: R$ 197,68 | obtido: R$ 197,68
+[ OK  ] Total Daniel | esperado: R$ 175,01 | obtido: R$ 175,01
+[ OK  ] Custo total | esperado: R$ 943,10 | obtido: R$ 943,10
+[ OK  ] Situação Cibely | esperado: Excede em R$ 11,24 | obtido: Excede em R$ 11,24
+[ OK  ] Situação José Airton | esperado: Excede em R$ 7,68 | obtido: Excede em R$ 7,68
+[ OK  ] Situação Felipe | esperado: Dentro do orçamento | obtido: Dentro do orçamento
+[ OK  ] Simulador: tem solução | esperado: true | obtido: true
+[ OK  ] Simulador: retira só o drink | esperado: Aperol Spritz | obtido: Aperol Spritz
+[ OK  ] Simulador: 1 retirada | esperado: 1 | obtido: 1
+[ OK  ] Simulador: soma das prioridades | esperado: 1 | obtido: 1
+[ OK  ] Simulador: Cibely | esperado: R$ 149,24 | obtido: R$ 149,24
+[ OK  ] Simulador: José Airton | esperado: R$ 155,68 | obtido: R$ 155,68
+[ OK  ] Simulador: total | esperado: R$ 817,10 | obtido: R$ 817,10
+[ OK  ] Simulador: original preservado | esperado: R$ 943,10 | obtido: R$ 943,10
+[ OK  ] Daniel com R$ 150,00: sem solução | esperado: false | obtido: false
+[ OK  ] Essenciais do Daniel custam R$ 155,68 | esperado: R$ 155,68 | obtido: R$ 155,68
+   mensagem: [Daniel: as despesas essenciais custam R$ 155,68 e o orçamento é R$ 150,00 (excesso de R$ 5,68)]
+
+Resultado: 101 verificações OK, 0 falharam.
