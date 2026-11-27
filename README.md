@@ -171,7 +171,9 @@ Para reproduzir pela interface: carregue o exemplo ou o cenário da equipe (as c
 
 ## Modelagem
 
-Diagrama de classes, justificativa das relações e operações principais: [docs/uml.md](docs/uml.md).
+![Diagrama de classes](docs/diagrama-de-classes.png)
+
+As classes estão agrupadas pelos pacotes do projeto (`modelo`, `controle`, `visao` e `persistencia`), o que mostra a organização MVC. A justificativa de cada relação e as operações principais estão em [docs/uml.md](docs/uml.md).
 
 ## Uso de inteligência artificial
 
